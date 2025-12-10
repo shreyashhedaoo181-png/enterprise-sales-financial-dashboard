@@ -1,0 +1,139 @@
+OrderID,OrderDate,Region,Country,ProductCategory,ProductName,UnitsSold,UnitPrice,TotalRevenue,COGS,Profit
+1001,2021-01-05,North America,USA,Electronics,Laptop Pro 15,42,1200,50400,38000,12400
+1002,2021-01-06,Europe,Germany,Fashion,Premium Jacket,65,150,9750,6100,3650
+1003,2021-01-06,Asia,India,Electronics,Smartphone X,120,450,54000,38000,16000
+1004,2021-01-07,South America,Brazil,Home Appliances,Air Cooler Max,33,300,9900,6200,3700
+1005,2021-01-07,North America,Canada,Beauty,Cosmetic Kit,88,60,5280,3100,2180
+1006,2021-01-08,Asia,Japan,Electronics,Noise Cancelling Headphones,55,200,11000,7500,3500
+1007,2021-01-08,Europe,France,Fashion,Slim Fit Shirt,72,40,2880,1800,1080
+1008,2021-01-09,Africa,Nigeria,FMCG,Energy Drink Pack,140,15,2100,1200,900
+1009,2021-01-09,Asia,India,Furniture,Office Chair Pro,27,180,4860,3000,1860
+1010,2021-01-10,North America,USA,Electronics,Tablet XL,45,350,15750,9700,6050
+1011,2021-01-11,Europe,UK,FMCG,Protein Bars Pack,105,25,2625,1550,1075
+1012,2021-01-11,Asia,China,Electronics,4K LED TV,39,800,31200,23000,8200
+1013,2021-01-12,South America,Argentina,Beauty,Perfume Set,67,90,6030,3900,2130
+1014,2021-01-12,Asia,India,Fashion,Sport Shoes,54,70,3780,2500,1280
+1015,2021-01-13,Europe,Italy,Home Appliances,Vacuum Cleaner,23,250,5750,3900,1850
+1016,2021-01-13,Africa,Kenya,FMCG,Biscuit Family Pack,160,10,1600,900,700
+1017,2021-01-14,Asia,Japan,Electronics,Gaming Console,29,500,14500,10200,4300
+1018,2021-01-14,North America,Canada,Furniture,Study Table,31,250,7750,5200,2550
+1019,2021-01-15,Asia,India,FMCG,Coffee Powder,97,12,1164,700,464
+1020,2021-01-15,Europe,Germany,Fashion,Leather Boots,38,160,6080,4300,1780
+1021,2021-01-16,Asia,India,Electronics,Bluetooth Speaker,84,45,3780,2500,1280
+1022,2021-01-16,Europe,Spain,Fashion,Denim Jeans,52,55,2860,1800,1060
+1023,2021-01-17,North America,USA,Furniture,Recliner Sofa,18,650,11700,8300,3400
+1024,2021-01-17,Asia,China,Home Appliances,Microwave Oven,41,220,9020,6100,2920
+1025,2021-01-18,Africa,Egypt,FMCG,Milk Powder Pack,130,18,2340,1400,940
+1026,2021-01-18,South America,Chile,Beauty,Facewash Pack,70,25,1750,1100,650
+1027,2021-01-19,Europe,France,Electronics,Smartwatch Z,66,150,9900,6700,3200
+1028,2021-01-19,Asia,India,Furniture,Wooden Wardrobe,17,450,7650,5200,2450
+1029,2021-01-20,North America,USA,FMCG,Kids Cereal Pack,120,9,1080,600,480
+1030,2021-01-20,Europe,Italy,Furniture,Designer Lamp,34,120,4080,2600,1480
+1031,2021-01-21,Asia,Japan,Electronics,Drone Camera,28,900,25200,17500,7700
+1032,2021-01-21,Africa,South Africa,Fashion,Sunglasses Pro,63,80,5040,3100,1940
+1033,2021-01-22,South America,Brazil,Home Appliances,Electric Kettle,55,60,3300,2000,1300
+1034,2021-01-22,Asia,India,FMCG,Instant Noodles Pack,180,7,1260,800,460
+1035,2021-01-23,Europe,Germany,Electronics,Printer LaserJet,26,300,7800,5200,2600
+1036,2021-01-23,Asia,China,Fashion,Woolen Jacket,44,100,4400,3000,1400
+1037,2021-01-24,North America,Canada,Beauty,Hair Serum,95,35,3325,2100,1225
+1038,2021-01-24,Asia,India,Electronics,Portable Hard Drive,59,75,4425,3000,1425
+1039,2021-01-25,Europe,UK,Furniture,Office Desk,29,260,7540,5000,2540
+1040,2021-01-25,South America,Argentina,Fashion,Sports T-shirt,87,30,2610,1700,910
+1041,2021-01-26,Asia,India,FMCG,Tea Premium Pack,140,15,2100,1400,700
+1042,2021-01-26,Africa,Nigeria,Beauty,Lotion Bottle,100,22,2200,1400,800
+1043,2021-01-27,Asia,Japan,Electronics,Camera Lens,32,600,19200,13800,5400
+1044,2021-01-27,Europe,France,Home Appliances,Toaster Machine,48,50,2400,1500,900
+1045,2021-01-28,North America,USA,FMCG,Chocolate Box,150,12,1800,1100,700
+1046,2021-01-28,Asia,China,Fashion,Formal Shoes,37,140,5180,3700,1480
+1047,2021-01-29,Europe,Italy,Electronics,Air Purifier Pro,21,350,7350,5100,2250
+1048,2021-01-29,Africa,Kenya,Furniture,Plastic Chair Set,44,40,1760,1200,560
+1049,2021-01-30,Asia,India,Home Appliances,Ceiling Fan,58,70,4060,2800,1260
+1050,2021-01-30,South America,Chile,FMCG,Cooking Oil Pack,110,20,2200,1400,800
+1051,2021-01-31,Europe,Germany,Electronics,Wireless Keyboard,62,45,2790,1800,990
+1052,2021-02-01,Asia,India,Fashion,Women Kurti,73,35,2555,1600,955
+1053,2021-02-01,North America,USA,Home Appliances,Air Fryer,34,160,5440,3800,1640
+1054,2021-02-02,Asia,China,FMCG,Soft Drink Pack,170,8,1360,800,560
+1055,2021-02-02,South America,Brazil,Beauty,Shampoo Bottle,102,30,3060,1950,1110
+1056,2021-02-03,Africa,Nigeria,Fashion,Casual Sandals,58,40,2320,1500,820
+1057,2021-02-03,Europe,UK,Electronics,Portable Speaker,37,100,3700,2500,1200
+1058,2021-02-04,Asia,Japan,Home Appliances,Blender Pro,29,130,3770,2500,1270
+1059,2021-02-04,North America,Canada,FMCG,Baby Food Pack,115,14,1610,1000,610
+1060,2021-02-05,Europe,Spain,Beauty,Face Cream,88,28,2464,1600,864
+1061,2021-02-05,Asia,India,Electronics,Stylus Pen,92,20,1840,1200,640
+1062,2021-02-06,South America,Argentina,Fashion,Hoodie,44,70,3080,2100,980
+1063,2021-02-06,Africa,Kenya,FMCG,Rice Bag 10kg,72,20,1440,1000,440
+1064,2021-02-07,Asia,China,Electronics,Gaming Mouse,80,30,2400,1500,900
+1065,2021-02-07,North America,USA,Furniture,Bookshelf,25,200,5000,3400,1600
+1066,2021-02-08,Europe,Italy,Beauty,Hair Color Pack,54,50,2700,1800,900
+1067,2021-02-08,Asia,Japan,FMCG,Green Tea Box,110,18,1980,1300,680
+1068,2021-02-09,South America,Chile,Electronics,Bluetooth Earbuds,49,90,4410,3000,1410
+1069,2021-02-09,Europe,Germany,Furniture,Dining Table 6-seater,12,750,9000,6400,2600
+1070,2021-02-10,Africa,Egypt,Home Appliances,Room Heater,39,85,3315,2300,1015
+1071,2021-02-10,Asia,India,Fashion,Men Hoodie,66,60,3960,2500,1460
+1072,2021-02-11,Europe,France,FMCG,Olive Oil Pack,98,25,2450,1600,850
+1073,2021-02-11,North America,USA,Electronics,Home Security Camera,44,180,7920,5400,2520
+1074,2021-02-12,Africa,South Africa,Beauty,Makeup Kit,57,70,3990,2600,1390
+1075,2021-02-12,Asia,Japan,Electronics,Robot Vacuum,22,350,7700,5400,2300
+1076,2021-02-13,Europe,UK,Fashion,Trench Coat,31,140,4340,3000,1340
+1077,2021-02-13,Asia,India,FMCG,Flour Bag 5kg,140,12,1680,1100,580
+1078,2021-02-14,North America,Canada,Electronics,LED Monitor 24,28,170,4760,3300,1460
+1079,2021-02-14,Africa,Nigeria,Home Appliances,Pressure Cooker,61,65,3965,2800,1165
+1080,2021-02-15,Asia,China,Fashion,Leather Jacket,38,160,6080,4200,1880
+1081,2021-02-15,South America,Brazil,FMCG,Toilet Cleaner,95,10,950,650,300
+1082,2021-02-16,Asia,India,Beauty,Body Lotion,120,18,2160,1400,760
+1083,2021-02-16,Europe,Italy,Electronics,Kitchen Mixer,26,180,4680,3100,1580
+1084,2021-02-17,North America,USA,FMCG,Peanut Butter Jar,72,25,1800,1150,650
+1085,2021-02
+1101,2021-02-26,Europe,Germany,Electronics,Smart Speaker Mini,76,55,4180,2900,1280
+1102,2021-02-26,Asia,India,Fashion,Ladies Handbag,66,85,5610,3900,1710
+1103,2021-02-27,North America,USA,Home Appliances,Water Purifier,21,300,6300,4400,1900
+1104,2021-02-27,Africa,Egypt,FMCG,Chips Family Pack,125,8,1000,600,400
+1105,2021-02-28,Europe,France,Beauty,Face Serum,59,45,2655,1700,955
+1106,2021-02-28,Asia,China,Electronics,Wireless Charger,82,25,2050,1350,700
+1107,2021-03-01,South America,Brazil,Fashion,Casual Shirt,47,60,2820,1900,920
+1108,2021-03-01,Africa,Kenya,FMCG,Cooking Salt Pack,150,4,600,350,250
+1109,2021-03-02,Asia,Japan,Home Appliances,Electric Water Heater,18,220,3960,2700,1260
+1110,2021-03-02,North America,Canada,Electronics,Bluetooth Headset,53,80,4240,3000,1240
+1111,2021-03-03,Europe,UK,Fashion,Leather Belt,67,40,2680,1700,980
+1112,2021-03-03,Asia,India,FMCG,Tomato Ketchup,102,15,1530,1050,480
+1113,2021-03-04,South America,Argentina,Beauty,Lipstick Set,72,50,3600,2300,1300
+1114,2021-03-04,Asia,China,Electronics,Mechanical Keyboard,39,120,4680,3100,1580
+1115,2021-03-05,North America,USA,Furniture,Coffee Table,22,200,4400,3100,1300
+1116,2021-03-05,Africa,Nigeria,FMCG,Instant Soup Pack,140,6,840,500,340
+1117,2021-03-06,Asia,Japan,Electronics,Action Camera,31,260,8060,5700,2360
+1118,2021-03-06,Europe,Germany,Fashion,Sports Jacket,33,150,4950,3300,1650
+1119,2021-03-07,Asia,India,Home Appliances,Gas Stove 2 Burner,27,120,3240,2100,1140
+1120,2021-03-07,South America,Brazil,FMCG,Wheat Flour 10kg,85,20,1700,1200,500
+1121,2021-03-08,Europe,France,Beauty,Nail Polish Kit,96,25,2400,1500,900
+1122,2021-03-08,Africa,Egypt,Electronics,USB-C Cable,110,12,1320,800,520
+1123,2021-03-09,Asia,China,Fashion,Joggers Pants,73,45,3285,2100,1185
+1124,2021-03-09,North America,Canada,FMCG,Nutrition Drink Box,102,18,1836,1200,636
+1125,2021-03-10,Europe,Italy,Home Appliances,Chimney Hood,16,450,7200,5200,2000
+1126,2021-03-10,Asia,Japan,Electronics,Laptop Stand,69,50,3450,2400,1050
+1127,2021-03-11,Africa,Nigeria,Fashion,Summer Dress,52,55,2860,1900,960
+1128,2021-03-11,Asia,India,FMCG,Lentils Bag,120,14,1680,1100,580
+1129,2021-03-12,South America,Chile,Beauty,Body Wash Pack,81,30,2430,1600,830
+1130,2021-03-12,Europe,Germany,Electronics,Graphics Card,14,600,8400,6200,2200
+1131,2021-03-13,North America,USA,Furniture,TV Unit,19,300,5700,4100,1600
+1132,2021-03-13,Asia,China,FMCG,Tissue Box Pack,150,6,900,550,350
+1133,2021-03-14,Europe,UK,Fashion,Formal Shirt,58,48,2784,1800,984
+1134,2021-03-14,Asia,Japan,Electronics,Soundbar,23,220,5060,3500,1560
+1135,2021-03-15,Africa,Egypt,Home Appliances,Room Cooler,28,200,5600,3900,1700
+1136,2021-03-15,South America,Brazil,Beauty,Hair Gel Pack,62,22,1364,900,464
+1137,2021-03-16,Asia,India,FMCG,Cooking Oil 5L,85,32,2720,1900,820
+1138,2021-03-16,Europe,Spain,Electronics,LED Lamp,72,25,1800,1200,600
+1139,2021-03-17,North America,USA,Fashion,Jacket Winter,36,130,4680,3300,1380
+1140,2021-03-17,Asia,China,Home Appliances,Floor Cleaner,102,16,1632,1100,532
+1141,2021-03-18,Africa,Nigeria,FMCG,Sugar Pack 5kg,90,15,1350,900,450
+1142,2021-03-18,Asia,Japan,Electronics,Mechanical Mouse,51,40,2040,1300,740
+1143,2021-03-19,Europe,Germany,Beauty,Shaving Kit,46,65,2990,2000,990
+1144,2021-03-19,North America,Canada,Electronics,Bluetooth Soundbar,33,140,4620,3200,1420
+1145,2021-03-20,Asia,India,Furniture,Bookshelf Medium,21,180,3780,2600,1180
+1146,2021-03-20,South America,Argentina,FMCG,Soap Pack,150,12,1800,1200,600
+1147,2021-03-21,Europe,France,Fashion,Graphic Tee,77,35,2695,1800,895
+1148,2021-03-21,Asia,China,Electronics,HD Webcam,45,90,4050,2800,1250
+1149,2021-03-22,North America,USA,Home Appliances,Washing Machine,13,550,7150,5200,1950
+1150,2021-03-22,Africa,Kenya,FMCG,Biscuit Pack Mini,140,9,1260,800,460
+
+
+
